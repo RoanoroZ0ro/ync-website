@@ -1,158 +1,90 @@
 <!DOCTYPE html>
 <!--
-  This is your YNC Roblox Rivals clan website!
-  Everything below is "code" that your web browser reads
-  and turns into the website you see.
+  HOME PAGE - index.html
+  This is the main page of your site. When someone visits / they see this.
+  Notice it links to style.css with: <link rel="stylesheet" href="style.css">
+  Those links between pages use href="about.html" etc.
 
-  You can edit this file in any text editor (like Notepad or VS Code).
-
-  Let's learn as we go - each section has a comment (writing after
-  the <!-- markers) explaining what it does.
+  The hero image is the REAL RIVALS game cover from Roblox (not AI generated),
+  and your real Roblox avatar is shown below. Try editing the text!
 -->
-
 <html lang="en">
 <head>
-  <!-- The "head" section is like the brain of the page.
-       It holds information about the page but doesn't show
-       anything directly on screen (except the title). -->
-
-  <!-- This tells the browser to use text correctly. -->
   <meta charset="UTF-8">
-
-  <!-- This makes the site look good on phones too. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- This is the text that appears in the browser tab. -->
-  <title>YNC - Roblox Rivals Clan</title>
-
-  <!-- This is where we style the page - the COLORS, SHAPES, and FONTS.
-       All the CSS lives inside these <style> tags.
-       Changing a color here changes it everywhere. -->
-  <style>
-    /* Everything after this is CSS = how the page LOOKS */
-
-    body {
-      background-color: #0f0f1a;   /* dark navy background */
-      color: #ffffff;             /* white text */
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-
-    /* "header" is the top bar of the site */
-    header {
-      background-color: #e60000;  /* red - YNC team color */
-      padding: 20px;
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: 40px;
-      letter-spacing: 3px;   /* space between the letters */
-    }
-
-    nav a {
-      color: white;
-      margin: 0 15px;
-      text-decoration: none;  /* removes the underline on links */
-      font-weight: bold;
-    }
-
-    /* when you HOVER (put mouse over) a link, it turns yellow */
-    nav a:hover {
-      color: #ffd700;
-    }
-
-    main {
-      padding: 30px;
-      max-width: 800px;    /* keeps text from being too wide */
-      margin: auto;        /* centers the content */
-    }
-
-    h2 {
-      color: #ffd700;      /* gold for section titles */
-    }
-
-    .card {
-      background-color: #1a1a2e;
-      border: 2px solid #e60000;
-      border-radius: 10px;      /* rounded corners */
-      padding: 15px;
-      margin-bottom: 20px;
-    }
-
-    /* the .footer class styles the bottom of the page */
-    .footer {
-      background-color: #1a1a2e;
-      text-align: center;
-      padding: 15px;
-      color: #888888;
-    }
-  </style>
+  <title>YNC - Home</title>
+  <!-- link to the shared stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- The "body" is everything you actually SEE on the page. -->
 
-  <!-- === HEADER / TOP OF PAGE === -->
+  <!-- NAVIGATION BAR - same on every page. class="active" marks THIS page. -->
   <header>
     <h1>YNC</h1>
     <nav>
-      <a href="#about">About</a>
-      <a href="#join">How to Join</a>
-      <a href="#rules">Rules</a>
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="how-to-join.html">How to Join</a>
     </nav>
   </header>
 
-  <!-- === MAIN CONTENT === -->
+  <!-- HERO BANNER - now shows the REAL RIVALS game cover -->
+  <div class="hero">
+    <img src="images/rivals-cover.jpg" alt="RIVALS game cover on Roblox">
+    <div class="overlay">
+      <h2>YNC CLAN</h2>
+      <p>We drop, we fight, we win. Join the squad.</p>
+    </div>
+  </div>
+
   <main>
+    <section>
+      <h2>Welcome to YNC</h2>
+      <p>
+        This is the home of the YNC Roblox Rivals clan. We're a squad of
+        players who dominate Rivals together. New members always welcome!
+      </p>
+      <!-- Buttons that link to the other pages -->
+      <a class="btn" href="about.html">Our Story</a>
+      <a class="btn btn-dark" href="how-to-join.html">Join YNC</a>
+    </section>
 
-    <!-- "About" section. The id lets the nav links jump here. -->
-    <section id="about">
-      <h2>About YNC</h2>
+    <!-- The Leader + real game link section -->
+    <section>
+      <h2>Clan Leader</h2>
       <div class="card">
         <p>
-          YNC is a Roblox Rivals clan. We play together, train together,
-          and dominate the servers. This is where you can write your
-          clan's story - what makes YNC awesome?
+          Our leader is <strong>YMC_Lucas</strong>.
+          Wanna see who runs the squad? Here's the real avatar:
+        </p>
+        <!-- YOUR real Roblox avatar -->
+        <img class="avatar" src="images/lucas-avatar.png" alt="YMC_Lucas avatar on Roblox">
+        <p>
+          <a class="btn" href="https://www.roblox.com/users/4037446029/profile" target="_blank"
+             rel="noopener">View My Roblox Profile</a>
         </p>
       </div>
     </section>
 
-    <!-- "How to Join" section -->
-    <section id="join">
-      <h2>How to Join</h2>
+    <!-- Real game link -->
+    <section>
+      <h2>Play Rivals</h2>
       <div class="card">
+        <p>RIVALS is the intense first-person shooter we all play. Jump in:</p>
+        <!-- REAL RIVALS game icon + link -->
         <p>
-          Want to join the clan? Here you can write the steps.
-          For example:
+          <img class="avatar" src="images/rivals-icon.png" alt="RIVALS game icon">
         </p>
-        <ul>
-          <li>Add me on Roblox</li>
-          <li>Send a friend request to the clan leader</li>
-          <li>Join our Discord server (add the link here)</li>
-        </ul>
+        <p>
+          <a class="btn" href="https://www.roblox.com/games/17625359962/RIVALS" target="_blank"
+             rel="noopener">Play RIVALS on Roblox</a>
+        </p>
       </div>
     </section>
-
-    <!-- "Rules" section -->
-    <section id="rules">
-      <h2>Clan Rules</h2>
-      <div class="card">
-        <ul>
-          <li>Be respectful to teammates</li>
-          <li>No cheating</li>
-          <li>Practice at least twice a week</li>
-        </ul>
-      </div>
-    </section>
-
   </main>
 
-  <!-- === BOTTOM OF THE PAGE === -->
   <div class="footer">
-    Made by YNC &hearts; <!-- the &hearts; makes a little heart -->
+    Made by YNC &hearts; | <a href="https://roanoroz0ro.github.io/ync-website/">Public version</a>
   </div>
 </body>
 </html>

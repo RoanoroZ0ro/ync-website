@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  ABOUT PAGE - about.html
+  This page shows at /about thanks to our nginx "try_files" rule.
+  It uses a 2-column layout (.two-col) - image on one side, text on the other.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YNC - About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR - About is the active page here -->
+  <header>
+    <h1>YNC</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="how-to-join.html">How to Join</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>About YNC</h2>
+
+      <!-- 2-column layout: image + text side by side -->
+      <div class="two-col">
+        <div>
+          <div class="card">
+            <img src="images/rivals-cover.jpg" alt="The RIVALS game we play on Roblox">
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Our Story</h3>
+            <p>
+              YNC started as a few friends who loved playing Rivals together.
+              Now we're a growing clan who back each other up, share strategies,
+              and always push for the win.
+            </p>
+            <h3>What We Stand For</h3>
+            <ul>
+              <li>Teamwork over everything</li>
+              <li>Respect every player</li>
+              <li>Practice to get better every day</li>
+            </ul>
+            <a class="btn" href="how-to-join.html">Want in? Join us</a>
+            <a class="btn btn-dark" href="index.html">Go Home</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer">
+    Made by YNC &hearts;
+  </div>
+</body>
+</html>

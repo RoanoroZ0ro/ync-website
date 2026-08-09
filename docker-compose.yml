@@ -1,0 +1,17 @@
+# This file tells Docker how to run your website.
+# Run it with:  docker compose up -d
+# Then open:     http://localhost:8090
+#
+# Bind mounts mean edits to your files appear on refresh - NO rebuild needed!
+#   - the whole site folder is mounted into nginx so all pages + images work
+#   - our custom nginx config enables clean URLs like /about and /how-to-join
+services:
+  web:
+    image: nginx:alpine
+    container_name: ync-web
+    ports:
+      - "8090:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    restart: unless-stopped
