@@ -149,6 +149,19 @@ p {
   min-width: 250px;
 }
 
+/* a 3-column layout used for the map gallery on the home page */
+.three-col {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;     /* wraps on small screens */
+}
+
+.three-col > div {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+}
+
 /* === LISTS === */
 ul, ol {
   margin-left: 25px;
